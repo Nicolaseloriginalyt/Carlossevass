@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Carlossevas | Blog Oficial</title>
+  <meta name="description" content="Blog Oficial de Carlossevas - Bailarín y Creador de Contenido de Villa San José"/>
+  
+  <style>
+    :root {
+      --pink: #ff00aa;
+      --neon: #ff33ff;
+      --dark: #0a0a0a;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background-color: var(--dark);
+      color: #eee;
+      line-height: 1.6;
+    }
+
+    /* Luces LED brillantes en el Hero */
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)), 
+                  url('https://files.oaiusercontent.com/file-czgOZ') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: radial-gradient(circle at 30% 20%, rgba(255, 0, 170, 0.4) 0%, transparent 50%),
+                  radial-gradient(circle at 70% 80%, rgba(255, 50, 255, 0.35) 0%, transparent 50%);
+      animation: ledPulse 4s infinite alternate ease-in-out;
+      pointer-events: none;
+      z-index: 1;
+    }
+    @keyframes ledPulse {
+      0% { opacity: 0.6; transform: scale(1); }
+      100% { opacity: 1; transform: scale(1.08); }
+    }
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(10,10,10,0.95);
+      z-index: 1000;
+      padding: 18px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      backdrop-filter: blur(10px);
+    }
+    .logo {
+      font-size: 2.2rem;
+      font-weight: bold;
+      color: var(--neon);
+      text-shadow: 0 0 25px var(--neon);
+    }
+
+    .hero-content h1 {
+      font-size: 5.8rem;
+      margin-bottom: 10px;
+      text-shadow: 0 0 40px var(--pink), 0 0 80px var(--neon);
+      z-index: 2;
+      position: relative;
+    }
+    .hero-content p {
+      font-size: 1.9rem;
+      margin-bottom: 30px;
+      z-index: 2;
+      position: relative;
+    }
+
+    .btn {
+      padding: 16px 45px;
+      background: var(--pink);
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-size: 1.3rem;
+      cursor: pointer;
+      transition: 0.4s;
+      text-decoration: none;
+      display: inline-block;
+      box-shadow: 0 0 30px var(--neon);
+      z-index: 2;
+      position: relative;
+    }
+    .btn:hover {
+      background: #ff33bb;
+      transform: scale(1.12);
+      box-shadow: 0 0 50px #ff00ff;
+    }
+
+    section {
+      padding: 90px 5%;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+    h2 {
+      font-size: 3.3rem;
+      text-align: center;
+      margin-bottom: 60px;
+      color: var(--neon);
+      text-shadow: 0 0 20px var(--pink);
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    .about img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 20px 50px rgba(255, 0, 170, 0.5);
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      border-radius: 18px;
+      transition: all 0.4s ease;
+    }
+    .gallery img:hover {
+      transform: scale(1.07);
+      box-shadow: 0 0 50px rgba(255, 0, 170, 0.7);
+    }
+
+    .social {
+      text-align: center;
+      font-size: 3.8rem;
+      margin: 50px 0;
+    }
+    .social a {
+      color: #ff00aa;
+      margin: 0 25px;
+      transition: 0.3s;
+    }
+    .social a:hover { 
+      color: #ffffff; 
+      text-shadow: 0 0 30px #ff00ff;
+      transform: translateY(-8px); 
+    }
+
+    footer {
+      background: #050505;
+      text-align: center;
+      padding: 60px 20px;
+      color: #777;
+      font-size: 1.1rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero-content h1 { font-size: 4rem; }
+      .about { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">CARLOSSEVAS</div>
+    <div>
+      <a href="#sobre" style="color:#eee; margin:0 18px; text-decoration:none;">Sobre Mí</a>
+      <a href="#galeria" style="color:#eee; margin:0 18px; text-decoration:none;">Galería</a>
+      <a href="#redes" style="color:#eee; margin:0 18px; text-decoration:none;">Redes</a>
+    </div>
+  </nav>
+
+  <!-- HERO con luces LED -->
+  <header>
+    <div class="hero-content">
+      <h1>CARLOSSEVAS</h1>
+      <p>Bailarín • Creador de Contenido • Streamer</p>
+      <p style="font-size:1.5rem;">Villa San José • Toledo, Canelones, Uruguay</p>
+      <a href="#sobre" class="btn">Conoceme</a>
+    </div>
+  </header>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre">
+    <h2>Sobre Carlossevas</h2>
+    <div class="about">
+      <img src="content.png" alt="Carlossevas">
+      <div>
+        <h3>¡Hola! Soy Carlos Vázquez</h3>
+        <p style="font-size:1.25rem; margin-top:20px;">
+          Tengo 16 años y soy de <strong>Villa San José, Toledo, Canelones, Uruguay</strong>.<br><br>
+          Me apasiona el baile, los trends y crear contenido. Comparto mi día a día, coreografías y momentos en TikTok, Kick y demás redes.
+        </p>
+        <p style="font-size:1.25rem; margin-top:25px;">
+          Gracias a todos los que me apoyan y siguen creciendo conmigo. ¡Esto recién empieza! 🔥
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section id="galeria" style="background:#141414;">
+    <h2>Galería</h2>
+    <div class="gallery">
+      <img src="content (1).png" alt="">
+      <img src="content (2).png" alt="">
+      <img src="content (3).png" alt="">
+      <img src="content (4).png" alt="">
+      <img src="content (5).png" alt="">
+      <img src="content (6).png" alt="">
+      <img src="content (7).png" alt="">
+      <img src="content (8).png" alt="">
+      <img src="content (9).png" alt="">
+      <img src="content (10).png" alt="">
+    </div>
+  </section>
+
+  <!-- REDES -->
+  <section id="redes">
+    <h2>Seguime</h2>
+    <div class="social">
+      <a href="https://www.tiktok.com/@carlossevas" target="_blank">Tiktok</a>
+      <a href="https://kick.com/carlossevass" target="_blank">Kick</a>
+      <a href="https://www.instagram.com/carlossevass/" target="_blank">Instagram</a>
+      <a href="https://www.youtube.com/@Carlossevass" target="_blank">YouTube</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Carlossevas - Blog Oficial</p>
+    <p>Hecho con 🔥 y luces LED para el crack de Villa San José</p>
+  </footer>
+
+</body>
+</html>
